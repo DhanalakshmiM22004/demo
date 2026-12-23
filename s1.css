@@ -1,0 +1,159 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #141625;
+    color: #fff;
+}
+
+/* Navigation */
+header {
+    background-color: #1d1f2b;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    padding: 5px;
+    background-color: #2a2d3e;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    background-color: #000;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: absolute;
+    bottom: 20px;
+    left: 50px;
+}
+
+.hero-content h1 {
+    font-size: 24px;
+}
+
+.play-button {
+    background-color: #fbae1a;
+    padding: 10px 20px;
+    border: none;
+    color: #000;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #1d1f2b;
+}
+
+.categories button {
+    background-color: #fbae1a;
+    border: none;
+    color: black;
+    padding: 10px 15px;
+    margin: 0 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Movies Section */
+.movies {
+    padding: 20px;
+}
+
+.movies h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.movie-grid {
+    display: flex;
+    justify-content: space-between;
+}
+
+.movie-item {
+    text-align: center;
+    width: 23%;
+}
+
+.movie-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.movie-item h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* Trending Section */
+.trends {
+    padding: 20px;
+    background-color: #1d1f2b;
+}
+
+.trends h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.trend-list {
+    list-style: none;
+}
+
+.trend-list li {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #141625;
+}
